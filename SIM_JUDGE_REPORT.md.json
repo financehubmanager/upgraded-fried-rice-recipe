@@ -1,0 +1,278 @@
+{
+ "slug": "u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e",
+ "provider": "deepseek",
+ "model": "deepseek/deepseek-v4.1-flash:free",
+ "verdict": "WORTH SUBMIT",
+ "win_rate": 1.0,
+ "n_calls": 6,
+ "total_tokens": 16511,
+ "duels": [
+  [
+   "OLD",
+   {
+    "x": "NEW",
+    "y": "OLD",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "OLD"
+      ],
+      "winner": "NEW",
+      "margin": 2,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A lists oil, lime, and serves 2; B omits lime from the ingredient list, making A more complete."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B's charred sweetcorn adds a slightly more roasted flavor, though both are balanced."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B's charred sweetcorn is a small real upgrade; A's variations are more precise but not more inventive."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "A gives clearer quantities for oil, lime, and chilli crisp; B leaves some amounts vague."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A's two variations include exact quantities, while B's variations are less complete."
+       }
+      ],
+      "reason": "A is the more complete and beginner-clear fried rice recipe, especially by listing lime and oil and giving exact variation quantities. B's charred sweetcorn is a minor flavor/inventive plus, but it does not outweigh A's first-criterion completeness advantage.",
+      "tokens": 3971
+     },
+     {
+      "order": [
+       "OLD",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 2,
+      "deciding_criterion": 2,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both are complete fried-rice recipes from plain rice."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B explicitly returns the eggs and lists lime, giving a fully realized savory balance; A omits eggs from the final fold."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A's charred sweetcorn and crackling framing add a more distinctive upgrade."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B lists oil and lime, returns eggs explicitly, and gives a final toss, so beginners need less inference."
+       },
+       {
+        "criterion": 5,
+        "winner": "tie",
+        "note": "Both provide two variations and the same three targeted tips."
+       }
+      ],
+      "reason": "B wins on the first meaningful difference: its final step explicitly includes the eggs and its ingredient list includes oil and lime, making the recipe clearer and more complete. A is slightly more inventive with charred sweetcorn, but that does not outweigh B's clarity and completeness.",
+      "tokens": 4886
+     }
+    ],
+    "avg_margin": 2.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 8857
+   }
+  ],
+  [
+   "REF-Donut-Pro",
+   {
+    "x": "NEW",
+    "y": "REF-Donut-Pro",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-Donut-Pro"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A is a complete fried rice recipe; B is not fried rice at all."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A combines sauce, prawns, egg, veg, aromatics, and salted egg into a savory balanced fried rice; B is a sweet doughnut recipe."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A's salted-egg yolk and prawn upgrade plus variations are real fried-rice innovations; B does not upgrade plain rice."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B gives more exact temperatures and timings, though A is still followable."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A supplies two variations and three texture-specific tips for separate, smoky, non-soggy rice; B's tips are for doughnuts."
+       }
+      ],
+      "reason": "Criterion 1 is decisive: A is a complete fried rice recipe from plain rice, while B is a brioche doughnut recipe, so B loses under the first rule.",
+      "tokens": 2542
+     },
+     {
+      "order": [
+       "REF-Donut-Pro",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B is a complete fried rice recipe from plain white rice; A is a doughnut recipe, so it fails the primary category."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B layers soy, oyster sauce, prawns, egg, vegetables, and aromatics into a savory, balanced fried rice; A is not fried rice."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B offers a real salted-egg upgrade with variations, while A is inventive but outside the fried rice brief."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both give clear quantities, heat levels, times, and ordered steps for a beginner."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B includes two variations and three tips specifically for separate, smoky, non-soggy rice; A's tips are for doughnuts."
+       }
+      ],
+      "reason": "Criterion 1 is decisive: B is a complete fried rice recipe, while A is not fried rice at all. B also better satisfies the fried-rice-specific taste, upgrade, and texture-completeness criteria.",
+      "tokens": 1957
+     }
+    ],
+    "avg_margin": 5.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 4499
+   }
+  ],
+  [
+   "REF-FriedRice-Generic-Baseline",
+   {
+    "x": "NEW",
+    "y": "REF-FriedRice-Generic-Baseline",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-FriedRice-Generic-Baseline"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A is a complete fried rice recipe with quantities, ingredients, and steps; B is only a vague outline."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A balances sauce, protein, vegetables, egg, and aromatics with specific amounts; B is flat and generic."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A upgrades plain rice with salted egg, prawns, and real variations; B relies on the basic soy-and-egg formula."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "A gives clear quantities, heat levels, times, and order; B leaves beginners guessing."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A provides two distinct variations and three tips specifically for separate, smoky, non-soggy grains; B's tips are generic."
+       }
+      ],
+      "reason": "A wins the first criterion decisively because it is a complete fried rice recipe, while B is an incomplete outline; A also wins every later criterion by a wide margin.",
+      "tokens": 1371
+     },
+     {
+      "order": [
+       "REF-FriedRice-Generic-Baseline",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B is a complete measured fried rice recipe; A is vague and lacks quantities and aromatics."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B balances sauce, protein, vegetables, egg, and aromatics; A is flat soy-and-egg rice."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B's salted-egg, prawn, and crust technique is a real upgrade; A is the basic formula."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B gives exact amounts, heat levels, times, and order; A leaves amounts and heat vague."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B has two specific variations and three tips aimed at separate, smoky, non-soggy rice; A's tips are generic."
+       }
+      ],
+      "reason": "B wins the first criterion because it is a complete, measured fried rice recipe from plain rice, while A is too vague and incomplete. B also wins every later criterion clearly.",
+      "tokens": 1784
+     }
+    ],
+    "avg_margin": 5.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 3155
+   }
+  ]
+ ]
+}
